@@ -1,0 +1,6 @@
+@One_Stop_HostAddress = http://localhost:5089
+
+GET {{One_Stop_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
